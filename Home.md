@@ -7,7 +7,7 @@
 https://easylist-downloads.adblockplus.org/easylistchina+easylist.txt
 https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 https://easylist.to/easylist/fanboy-annoyance.txt
-http://tools.yiclear.com/ChinaList2.0.txt
+https://easylist.to/easylist/easyprivacy.txt
 https://hosts.nfz.moe/full/hosts
 https://raw.githubusercontent.com/vokins/yhosts/master/hosts
 https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts
